@@ -1,0 +1,48 @@
+{
+  "name": "qizheng-mcp",
+  "version": "0.1.0",
+  "description": "Lightweight MCP server for real-ephemeris Qizheng Siyu (Seven Regulators & Four Remainders) positions, true solar time and Twenty-Eight Mansion degrees. Pure astronomy, no interpretation.",
+  "type": "module",
+  "main": "./src/astronomy.js",
+  "bin": {
+    "qizheng-mcp": "./src/index.js"
+  },
+  "exports": {
+    ".": "./src/astronomy.js",
+    "./server": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/index.js",
+    "test": "node ./test/test.mjs",
+    "gen-fixtures": "node ./scripts/gen-fixtures.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "qizheng",
+    "qi-zheng-si-yu",
+    "seven-regulators",
+    "twenty-eight-mansions",
+    "chinese-astrology",
+    "ephemeris",
+    "true-solar-time",
+    "astronomy"
+  ],
+  "author": "Goxingtang (https://goxingtang.com)",
+  "homepage": "https://goxingtang.com/chart/",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "astronomy-engine": "^2.1.19",
+    "zod": "^4.6.7"
+  }
+}
